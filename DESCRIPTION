@@ -1,0 +1,22 @@
+Package: sparseVectorPkg
+Type: Package
+Title: Sparse Numeric Vector Tools
+Version: 0.1.0
+Authors@R: 
+    person("Asim", "Waheed", email = "asimwaheed204@utexas.edu", role = c("aut", "cre"))
+Description: Implements an S4 sparse_numeric class and methods for 
+    basic arithmetic, mean, norm, and standardization without converting
+    vectors to a dense format.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 4.0.0)
+Imports:
+    methods,
+    graphics
+Suggests:
+    testthat (>= 3.0.0),
+    pkgdown
+Config/testthat/edition: 3
